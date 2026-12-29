@@ -2,7 +2,7 @@
 
 # Aman Yadav
 
-**Frontend-Focused Full Stack Developer · Agentic AI Expert**
+**Applied AI Engineer · Forward Deployed Engineer · Full-Stack Systems**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-of-aman.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itsamanyadav18/)
@@ -20,49 +20,48 @@
 
 ## About Me
 
-I'm a full stack developer who takes products from zero to production — handling system design, architecture decisions, frontend, backend, DevOps, and AI integration. I've led end-to-end development of AI-powered platforms with real users, focusing on performance, automation, and scalable infrastructure.
+I'm an **Applied AI & Forward Deployed Engineer** who takes ambiguous real-world problems from zero to production. I own the full stack of modern AI products — retrieval pipelines, agentic workflows, LLM evaluations, backend reliability, and clean user interfaces — with a focus on latency, cost efficiency, and systems that hold up under real user traffic.
 
 ---
 
-## 🚀 End-to-End Product Ownership
+## 🚀 Production AI Systems & End-to-End Ownership
 
-> Products I've independently architected, built, and shipped — from first line of code to production deployment.
+> Systems I've independently architected, built, evaluated, and shipped from scratch to production.
 
-### 🤖 AI Recruitment Platform
+### 🤖 AI Recruitment & Evaluation Platform
 
-| Phase | What I Did |
+| Layer | What I Built |
 |---|---|
-| **📐 Architecture** | Designed microservice flow with OpenAI SDK, Cloud Functions, and Firebase |
-| **⚙️ Backend** | Built serverless pipelines for resume parsing and AI-based candidate scoring |
-| **🎨 Frontend** | Developed recruiter and candidate dashboards in Next.js + Tailwind CSS |
-| **🔒 Auth & Security** | Integrated Firebase Auth with role-based access control |
-| **🚢 Deployment** | CI/CD on Vercel with automated staging and production environments |
-| **📊 Outcome** | Fully automated resume screening and interview evaluation, end-to-end |
+| **🧠 Applied AI** | Built RAG pipelines, Whisper audio transcription, and structured LLM candidate scoring |
+| **📏 Evals & Optimization** | Tuned prompts, retrieval thresholds, and model routing for consistent scoring accuracy |
+| **⚙️ Backend** | Engineered asynchronous resume-parsing and interview evaluation pipelines |
+| **🎨 Frontend** | Shipped recruiter and candidate dashboards in Next.js, TypeScript, and Tailwind CSS |
+| **🔒 Auth & Infra** | Implemented Firebase Auth with RBAC and automated staging/prod CI/CD on Vercel |
+| **📊 Impact** | Scaled to **10,000+ users**, cutting **LLM spend by 40%** and **latency by 60%** |
 
 ---
 
-### 📚 Learning Management System (LMS)
+### 🔎 Multi-Tenant Document Intelligence (RAG) Platform
 
-| Phase | What I Did |
+| Layer | What I Built |
 |---|---|
-| **📐 Architecture** | Planned scalable multi-tenant LMS with live sessions and assessment engine |
-| **⚙️ Backend** | Built adaptive assessment logic and AI-personalized content generation APIs |
-| **🎨 Frontend** | Created learner and instructor portals with real-time session support |
-| **💳 Payments** | Integrated Razorpay for subscriptions and one-time course purchases |
-| **🤖 Automation** | Set up n8n workflows for notifications, enrollment triggers, and ops |
-| **🚢 Deployment** | Deployed on Vercel with CI/CD and Firebase Storage for course media |
+| **🧠 Retrieval & Ranking** | Implemented hybrid search with reranking and strict tenant-isolated vector indexing |
+| **⚡ Performance** | Added a **50ms semantic cache** and version-pointer indexing for zero-downtime rollouts |
+| **⚙️ Backend** | Built async document ingestion queues, typed agent tools, and clean retry/fallback handling |
+| **📏 Reliability** | Set up two-layer retrieval + LLM-judge evaluation suites to catch chunking regressions |
+| **🚢 Deployment** | Containerized services with Docker and deployed across cloud infrastructure |
 
 ---
 
-### ⚡ WordPress → Next.js Migration
+### 📚 AI-Powered Learning Management System (LMS)
 
-| Phase | What I Did |
+| Layer | What I Built |
 |---|---|
-| **📐 Planning** | Audited existing WP site and mapped content to Strapi CMS schema |
-| **⚙️ Backend** | Configured Strapi CMS, RESTful content APIs, and Docker containerization |
-| **🎨 Frontend** | Rebuilt entire frontend in Next.js with SSG/SSR for SEO performance |
-| **🌐 Infrastructure** | Deployed on AWS Lightsail with Nginx reverse proxy and SSL |
-| **📊 Outcome** | **40% faster load time**, 99.9% uptime, improved Lighthouse scores |
+| **📐 Architecture** | Designed a scalable multi-tenant LMS supporting live sessions and adaptive assessments |
+| **🧠 Applied AI** | Built AI-personalized content generation and automated assessment alignment APIs |
+| **🎨 Frontend** | Created learner and instructor portals with real-time session workflows |
+| **🤖 Ops & Automation** | Integrated Razorpay billing and n8n workflows for enrollment triggers and notifications |
+| **🚢 Deployment** | Deployed with CI/CD on Vercel and cloud storage for course media |
 
 ---
 
@@ -70,13 +69,12 @@ I'm a full stack developer who takes products from zero to production — handli
 
 | Category | Technologies |
 |---|---|
-| **Languages** | `JavaScript` `TypeScript` `Python` `C++` `PHP` |
-| **Frontend** | `Next.js` `React.js` `Tailwind CSS` `shadcn/ui` `Bootstrap` `jQuery` |
-| **Backend** | `Node.js` `Express.js` `RESTful APIs` |
-| **Databases** | `PostgreSQL` `MongoDB` `MySQL` `Firebase Firestore` `Supabase` |
-| **AI & Automation** | `OpenAI SDK` `Google Cloud Functions` `n8n` |
-| **DevOps & Infra** | `Docker` `Nginx` `AWS Lightsail` `Vercel` `Linux` `Git & GitHub` |
-| **Testing & Tools** | `Jest` `Adobe Creative Suite` `Razorpay` |
+| **Applied AI & Agents** | `OpenAI SDK` `LangChain` `LangGraph` `Whisper` `RAG & Hybrid Search` `Reranking` `LLM Evals` `Agentic Workflows` |
+| **Vector & Data Stores** | `PostgreSQL` `Redis` `Pinecone` `ChromaDB` `MongoDB` `Supabase` `Firebase Firestore` |
+| **Languages** | `Python` `TypeScript` `JavaScript` `SQL` `C++` |
+| **Backend & Systems** | `FastAPI` `Node.js` `Express.js` `RESTful APIs` `Async Queues` `Semantic Caching` |
+| **Frontend** | `Next.js` `React` `Tailwind CSS` `shadcn/ui` |
+| **Cloud, DevOps & Ops** | `AWS (S3, VPC, IAM)` `GCP` `Docker` `Nginx` `Vercel` `n8n` `Linux` `Git & GitHub` |
 
 ---
 
