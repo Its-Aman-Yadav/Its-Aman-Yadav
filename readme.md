@@ -14,24 +14,27 @@
 
 ---
 
-I build and ship production AI systems from **zero to one** — handling **fast prototyping**, **end-to-end development**, and **full ownership** across frontend, backend, and infrastructure. Focused on **Applied AI**, **RAG systems**, **agentic workflows**, **semantic caching**, **latency optimization**, and **LLM cost cutting**.
+I build and ship production AI systems from **zero to one** — owning **fast prototyping**, **end-to-end development**, and **multi-tenant architecture** across frontend, backend, and infra. Focused on **Applied AI**, **advanced RAG**, **agentic workflows**, **semantic caching**, **latency optimization**, and **LLM cost cutting**.
 
 ---
 
 ### Selected Production Systems
 
-- **AI Recruitment & Evaluation Platform** — Owned end-to-end architecture, RAG pipelines, Whisper transcription, and LLM candidate scoring for **10,000+ users**. Cut **LLM spend by 40%** and **latency by 60%** through model routing and prompt optimization.
-- **Multi-Tenant Document Intelligence (RAG)** — Built hybrid search with reranking, **50ms semantic caching**, async ingestion queues, version-pointer indexing, and automated **LLM evals** to prevent retrieval regressions.
-- **AI-Powered Learning Management System** — Shipped a scalable multi-tenant LMS with adaptive AI assessments, live sessions, Razorpay billing, and n8n workflow automation.
+- **AI Recruitment & Evaluation Platform** — Owned end-to-end architecture, RAG pipelines, Whisper transcription, and structured LLM scoring for **10,000+ users**. Cut **LLM spend by 40%** and **latency by 60%** via model routing and prompt optimization.
+- **Multi-Tenant Document Intelligence (RAG)** — Built strict tenant-isolated vector indexing, hybrid search with **cross-encoder reranking**, **50ms Redis semantic caching**, zero-downtime pointer-flip re-indexing, abstention guardrails, and **LLM-as-a-judge evals**.
+- **AI-Powered Learning Management System** — Shipped a scalable **multi-tenant LMS** with adaptive AI assessments, live sessions, Razorpay billing, and n8n workflow automation.
 
 ---
 
 ### Tech Stack
 
-- **Applied AI:** `RAG Systems` `Agentic Workflows` `Hybrid Search` `Reranking` `Semantic Caching` `LLM Evals` `Prompt Engineering` `OpenAI SDK` `LangGraph` `LangChain` `Whisper`
-- **Backend & Data:** `Python` `FastAPI` `TypeScript` `Node.js` `PostgreSQL` `Redis` `Pinecone` `ChromaDB` `MongoDB` `Supabase` `Firebase`
-- **Frontend:** `Next.js` `React` `Tailwind CSS` `shadcn/ui`
-- **Infra & Ops:** `AWS (S3, VPC, IAM)` `GCP` `Docker` `Nginx` `Vercel` `CI/CD` `n8n` `Linux`
+| | |
+| :--- | :--- |
+| **Applied AI & RAG** | Hybrid Search · Cross-Encoder Reranking · Semantic Caching · Guardrails & Abstention · Structured Outputs · Whisper |
+| **Agents & Evals** | Tool-Calling Agents · LangGraph · LangChain · OpenAI SDK · LLM-as-a-Judge · Golden Dataset Evals |
+| **Backend & Data** | Python · FastAPI · TypeScript · Node.js · Multi-Tenancy · Async Queues · PostgreSQL · Redis · Pinecone · ChromaDB · Supabase |
+| **Frontend** | Next.js · React · Tailwind CSS · shadcn/ui |
+| **Cloud & Ops** | AWS (S3, VPC, IAM) · GCP · Docker · Nginx · Vercel · CI/CD · n8n · Linux |
 
 ---
 
